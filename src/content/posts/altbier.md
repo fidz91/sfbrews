@@ -81,8 +81,6 @@ recipe:
   fermentationNotes: "Primary - 5 to 10psi: 18°C for 7d @ 0.5 bar → Ambient Temp in Lean-To: 5-10 degrees, 10psi: 7°C for 2d @ 0.7 bar → Gelatin Finings: 7°C for 2d @ 0.7 bar → Move to Corny: 7°C for 17d @ 0.7 bar. Target carbonation: 2.6 vols CO2."
 ---
 
-*Draft imported from Brewfather (Batch #1). Add your narrative and photos, then flip `hidden: false` in the frontmatter to publish.*
-
 ## Recipe Concept & Overview
 
 After easing myself back in to brewing with a hoppy rye beer, I decided the **best** thing to try would be lots of new and different concepts so that I couldn't tell what had had any effect at all! I used BIAB rather than my cooler mash tun; I used pressure fermentation in a 19L OxeBar; I researched and actually made changes to my water chemistry; and it was my first time using the Brewfather recipe builder.
