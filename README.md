@@ -17,7 +17,13 @@ Starter copy-paste templates live in the [`_templates/`](./_templates/) folder (
 | [`_templates/blog-news-template.md`](./_templates/blog-news-template.md) | General Blog Posts, Gear Upgrades & Brewhouse News | `category: "news"` |
 | [`_templates/data-snippets.md`](./_templates/data-snippets.md) | Copy-paste snippets for the Homepage Taplist & Competition Ledger | — |
 
-### How to Publish a New Post
+### Importing Recipes from Brewfather
+1. In Brewfather, open a **Batch** → **Export** → **JSON** and save the `.json` file into **`_batches/`** (raw `.json` files are gitignored so they stay local).
+2. Run **`npm run import:batches`** to create a new draft post (`hidden: true`) in `src/content/posts/` with your grist, hops, mash, yeast, water profile, and Target vs. Actual table pre-filled.
+3. Add your narrative and drop a hero photo into `_images/<slug>.jpg`, then flip `hidden: false` when ready to publish.
+4. To refresh recipe specs on an already-imported post later (without overwriting your narrative), run **`npm run import:batches -- --update`**.
+
+### How to Publish a New Post Manually
 1. Copy the template you want from `_templates/` into **`src/content/posts/`**.
 2. Rename the file using lowercase words and hyphens (e.g. `src/content/posts/winter-baltic-porter-recipe.md`). The filename becomes the page URL.
 3. Fill in the top settings block (between the `---` lines) and write your post below in Markdown.
@@ -43,6 +49,7 @@ Starter copy-paste templates live in the [`_templates/`](./_templates/) folder (
 
 | Command | Action |
 | :--- | :--- |
+| `npm run import:batches` | Imports new Brewfather Batch JSON exports from `_batches/` as draft posts (add `-- --update` to refresh existing specs) |
 | `npm run dev` | Starts local preview server at `http://localhost:4321/sfbrews` |
 | `npm run build` | Builds the production site to `./dist/` (and validates all recipe/post schemas) |
 | `npm run preview` | Previews the production build locally |

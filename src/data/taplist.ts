@@ -51,7 +51,7 @@ export const ACTIVE_TAPS: TapEntry[] = [
     bjcpCode: '25B',
     srm: 16.5,
     tastingNotes: 'Spicy rye character, sourdugh crust maltiness, and dry farmhouse finish.',
-    postSlug: 'dark-rye-saison',
+    postSlug: 'trye-trye-again-dark-rye-saison',
   },
 ];
 
@@ -65,7 +65,7 @@ export const ACTIVE_FERMENTERS: FermenterEntry[] = [
     bjcpCode: '29B:13B',
     srm: 48.5,
     tastingNotes: 'Vigorous fermentation with S-04',
-    postSlug: 'cherry-stout',
+    postSlug: 'christmas-black-forest-stout',
   },
 ];
 

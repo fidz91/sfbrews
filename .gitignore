@@ -19,3 +19,7 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
+
+# local Brewfather batch exports (keep _batches/README.md tracked)
+_batches/*.json
+_batches/*.xml

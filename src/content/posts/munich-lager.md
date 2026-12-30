@@ -1,132 +1,117 @@
 ---
-title: "Munich Lager — Recipe & Brewday"
-subtitle: "Recipe formulation and brewday log for our clean, bready Munich Lager."
-description: "Recipe specifications, grist bill, hop schedule, and grain-to-glass brewday notes for our Munich Lager (ready to fill in)."
-pubDate: 2026-09-26
+title: "Munich Lager — If you're going to do wrong, do wrong right"
+subtitle: "Recipe & Brewday"
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Munich Lager (International Amber Lager — BJCP 2B)."
+pubDate: 2026-05-26
 category: "recipe"
 featured: false
-hidden: false
-beerStyle: "Munich Helles / Munich Lager — BJCP 4A"
+hidden: true
+batchNumber: "Batch #3"
+beerStyle: "International Amber Lager — BJCP 2B"
 readingTime: "5 min read"
-heroImage: "https://images.unsplash.com/photo-1571613316887-6f8d5cbf7ef7?auto=format&fit=crop&w=1200&q=80"
-tags: ["recipe", "brewday", "lager", "munich-lager"]
+# heroImage: "munich-lager.jpg"   # Drop _images/munich-lager.jpg to auto-set, or specify a filename/URL here
+tags: ["recipe", "brewday", "international-amber-lager", "munich-lager"]
 
-# ============================================================================
-# Fill in your exact Munich Lager recipe numbers and ingredients below:
-# ============================================================================
 recipe:
-  batchSize: "21.0 L"
+  batchSize: "16.6 L"
   boilTime: "60 min"
-  efficiency: "75%"
-  og: 1.048
+  efficiency: "80%"
+  og: 1.044
   fg: 1.010
-  abv: 5.0
-  ibu: 20
-  srm: 4.5
+  abv: 4.5
+  ibu: 22
+  srm: 10.3
 
   fermentables:
-    - name: "Pilsner Malt (fill in brand & weight)"
-      weight: "0.00 kg"
-      percentage: 85.0
-      lovibond: "1.8 °L"
-      notes: "Clean continental pilsner base"
-    - name: "Munich Malt (fill in weight)"
-      weight: "0.00 kg"
-      percentage: 12.0
-      lovibond: "8.0 °L"
-      notes: "Bready, malty depth"
-    - name: "Carahell / Melanoidin / Acidulated (fill in weight)"
-      weight: "0.00 kg"
-      percentage: 3.0
-      lovibond: "10.0 °L"
-      notes: "Foam stability and malt roundness"
+    - name: "Crisp Light Munich Malt"
+      weight: "3.00 kg"
+      percentage: 100
+      lovibond: "11.2 °L"
 
   hops:
-    - name: "Noble Bittering Hop (fill in variety)"
-      weight: "0 g"
-      alphaAcid: "0.0%"
+    - name: "German Tradition"
+      weight: "20 g"
+      alphaAcid: "4.3%"
       timing: "60 min"
       use: "Boil"
-      ibuContribution: 16
-    - name: "Noble Aroma Hop (fill in variety)"
-      weight: "0 g"
-      alphaAcid: "0.0%"
-      timing: "15 min"
+      ibuContribution: 15.4
+    - name: "German Tradition"
+      weight: "15 g"
+      alphaAcid: "4.3%"
+      timing: "20 min"
       use: "Boil"
-      ibuContribution: 4
+      ibuContribution: 6.6
 
   yeast:
-    name: "German Lager Yeast (fill in strain)"
-    lab: "Yeast Lab"
-    code: "Strain Code"
-    attenuation: "78%"
-    tempRange: "9.0°C – 12.0°C"
-    pitchNotes: "Add your starter / pitch rate, diacetyl rest, and lagering schedule here."
+    name: "NovaLager"
+    lab: "Lallemand (LalBrew)"
+    code: ""
+    attenuation: "84%"
+    tempRange: "10.0°C – 20.0°C"
+    pitchNotes: "Pitched 1 pkg (Dry). Measured attenuation: 76.6%."
 
   mash:
-    - step: "Saccharification / Step Mash"
-      temp: "65.0°C"
+    - step: "Single Infusion"
+      temp: "67.0°C"
       duration: "60 min"
-      notes: "Add your single-infusion or step-mash schedule here."
-    - step: "Mash Out"
-      temp: "76.0°C"
-      duration: "10 min"
-      notes: "Add sparge notes here."
 
   waterProfile:
-    profileName: "Target Soft Munich Lager Profile"
-    ca: 50
-    mg: 8
-    na: 10
-    cl: 65
-    so4: 50
-    hco3: 30
-    mashPh: 5.28
-    notes: "Add your water salt and acid adjustments here."
+    profileName: "Amber Balanced"
+    ca: 46
+    mg: 6
+    na: 8
+    cl: 54
+    so4: 56
+    hco3: 25
+    mashPh: 5.33
+    notes: "Additions: Calcium Chloride (CaCl2) 2 g, Campden Tablets 1 item, Epsom Salt (MgSO4) 1 g, Gypsum (CaSO4) 1 g. SO4:Cl ratio 1.03:1."
 
-  fermentationNotes: "Add cold fermentation temperature, diacetyl rest, and lagering duration notes here."
+  fermentationNotes: "Primary: 18°C for 14d @ 0.7 bar. Target carbonation: 2.5 vols CO2."
 ---
 
-*This placeholder is ready for your **Munich Lager** recipe and brewday writeup. Update the frontmatter values above and replace the sections below with your notes.*
+*Draft imported from Brewfather (Batch #3). Add your narrative and photos, then flip `hidden: false` in the frontmatter to publish.*
 
 ## Recipe Concept & Overview
 
-Write your introduction here—what you aimed for with this Munich Lager, your choice of German malts and noble hops, and how the lagering process went.
+Write your introduction here—what inspired **Munich Lager**, what you were aiming for in the glass, and how the batch turned out.
 
 ## Grist & Malt Philosophy
 
-- **Pilsner & Munich Malts**: How you balanced crisp drinkability with bready Munich malt richness.
-- **Specialty Malts**: Any foam or mash pH additions used.
+- **Crisp Light Munich Malt (`100%`)**: Add notes on its role in the grist.
 
 ## Hop Schedule & Water Chemistry
 
-Describe your noble hop additions and soft water profile.
+Describe your bittering and aroma hop strategy, along with your water profile adjustments and mash pH.
 
-## Brewday Timeline & Measurements
+## Finings & Adjunct Additions
 
-- **Water Prep**: Strike volume and water treatment additions.
-- **Mill & Mash-In**: Grain weight, mash temperatures, and mash pH reading.
-- **Vorlauf & Sparge**: Pre-boil volume and pre-boil gravity (`1.0XX`).
-- **Boil & Hop Additions**: Boil duration and noble hop additions.
-- **Chill & Pitch**: Chilling to lager pitch temperature, post-boil OG (`1.0XX`), and volume into fermenter.
+- **Protafloc**: 1 item (Boil @ 15 min)
 
 ## Target vs. Actual Numbers
 
+<!-- brewfather:target-vs-actual:start -->
 | Metric | Target | Actual | Notes |
 | :--- | :--- | :--- | :--- |
-| **Mash Temp** | `65.0°C` | `[Actual]` | *Fill in* |
-| **Mash pH** | `5.28` | `[Actual]` | *Fill in* |
-| **Pre-Boil Gravity** | `1.0XX` | `[Actual]` | *Fill in* |
-| **Original Gravity** | `1.0XX` | `[Actual]` | *Fill in* |
-| **Final Gravity** | `1.0XX` | `[Actual]` | *Fill in* |
+| **Mash Temp** | `67.0°C` | *—* | |
+| **Mash pH** | `5.33` | *—* | |
+| **Pre-Boil Gravity** | `1.036` | `1.035` | |
+| **Original Gravity** | `1.046` | `1.044` | |
+| **Final Gravity** | `1.008` | `1.010` | |
+| **ABV** | `5.0%` | `4.5%` | |
+| **Brewhouse Efficiency** | `75%` | `80%` | |
+| **Batch Size (Fermenter)** | `15.0 L` | `16.6 L` | |
+<!-- brewfather:target-vs-actual:end -->
 
-## Fermentation Log & Lagering
+## Brewday & Fermentation Log
 
-Walk through primary fermentation temperature, diacetyl rest timing, cold crash, and weeks of cold lagering.
+- **Brew Date**: 2026-05-26
+- **Packaged / Kegged**: 2026-06-12
 
-## Tasting Notes
+Add your grain-to-glass brewday observations, mash/lauter notes, fermentation progress, and conditioning details.
 
-- **Appearance**: Brilliant gold clarity and dense white foam head.
-- **Aroma**: Clean bready malt and floral/herbal noble hops.
-- **Flavor & Mouthfeel**: Crisp, rounded maltiness with a clean lager finish.
-- **Next Iteration Notes**: Any tweaks planned for the next batch.
+## Tasting Notes & Next Iteration
+
+- **Appearance**: Color, clarity, and head retention.
+- **Aroma**: Malt, hop, and yeast aromatics.
+- **Flavor & Mouthfeel**: Balance, finish, and body.
+- **What I'd Change Next Time**: Any tweaks planned for the next iteration.

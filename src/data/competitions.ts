@@ -62,7 +62,7 @@ export const COMPETITION_RECORDS: CompetitionRecord[] = [
     judgeSummary: 'Placeholder — add judge feedback and scoresheet notes here once results are announced in mid-November.',
     nextIterationPlan: 'Placeholder — add recipe adjustments for the next batch of Dark Rye Saison based on judge feedback.',
     postSlug: 'midlands-craft-brewers-homebrewer-of-the-year',
-    recipeSlug: 'dark-rye-saison',
+    recipeSlug: 'trye-trye-again-dark-rye-saison',
     // Hidden until mid-November: set `hidden: false` when ready to publish
     hidden: true,
     publishAfter: '2026-11-15',

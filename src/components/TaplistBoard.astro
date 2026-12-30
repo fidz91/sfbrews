@@ -1,6 +1,12 @@
 ---
+import { getCollection } from 'astro:content';
 import { ACTIVE_TAPS, ACTIVE_FERMENTERS, UPCOMING_BREWS } from '../data/taplist';
-import { withBase } from '../utils/srm';
+import { isPostVisible, withBase } from '../utils/srm';
+
+const visiblePostSlugs = new Set(
+  (await getCollection('posts')).filter(isPostVisible).map((p) => p.slug)
+);
+const canLink = (slug?: string) => Boolean(slug && visiblePostSlugs.has(slug));
 ---
 
 <section class="status-strip" id="taplist" aria-label="Currently On Tap, Fermenting, and Upcoming">
@@ -15,7 +21,7 @@ import { withBase } from '../utils/srm';
           ACTIVE_TAPS.map((tap, idx) => (
             <>
               {idx > 0 && <span class="sep">, </span>}
-              {tap.postSlug ? (
+              {canLink(tap.postSlug) ? (
                 <a href={withBase(`/posts/${tap.postSlug}`)} class="status-link">
                   {tap.name}
                 </a>
@@ -47,7 +53,7 @@ import { withBase } from '../utils/srm';
           ACTIVE_FERMENTERS.map((fv, idx) => (
             <>
               {idx > 0 && <span class="sep">, </span>}
-              {fv.postSlug ? (
+              {canLink(fv.postSlug) ? (
                 <a href={withBase(`/posts/${fv.postSlug}`)} class="status-link">
                   {fv.name}
                 </a>
@@ -72,7 +78,7 @@ import { withBase } from '../utils/srm';
           UPCOMING_BREWS.map((up, idx) => (
             <>
               {idx > 0 && <span class="sep">, </span>}
-              {up.postSlug ? (
+              {canLink(up.postSlug) ? (
                 <a href={withBase(`/posts/${up.postSlug}`)} class="status-link">
                   {up.name}
                 </a>
