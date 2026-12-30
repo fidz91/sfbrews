@@ -46,12 +46,12 @@ export const ACTIVE_TAPS: TapEntry[] = [
   {
     tapNumber: 1,
     tapLabel: 'ON TAP',
-    name: 'Dark Rye Saison',
-    style: 'Strong Dark Saison',
-    bjcpCode: '25B',
-    srm: 16.5,
-    tastingNotes: 'Spicy rye character, sourdugh crust maltiness, and dry farmhouse finish.',
-    postSlug: 'trye-trye-again-dark-rye-saison',
+    name: 'Cherry Stout',
+    style: 'Fruit Stout',
+    bjcpCode: '',
+    srm: 43.5,
+    tastingNotes: 'A roasty stout with the tang of cherries at the back. Easy drinking',
+    postSlug: 'cherry-stout',
   },
 ];
 
@@ -60,19 +60,19 @@ export const ACTIVE_FERMENTERS: FermenterEntry[] = [
   {
     tapNumber: 2,
     tapLabel: 'FERMENTING',
-    name: 'Cherry Stout',
-    style: 'Fruit Beer: Sweet Stout',
-    bjcpCode: '29B:13B',
-    srm: 48.5,
-    tastingNotes: 'Vigorous fermentation with S-04',
-    postSlug: 'christmas-black-forest-stout',
+    name: 'Cider',
+    style: 'Ross on Wye OneJuice',
+    bjcpCode: '',
+    srm: ,
+    tastingNotes: 'Split batch, some wild, some with CML Cider yeast',
+    postSlug: 'cider-onejuice',
   },
 ];
 
 export const UPCOMING_BREWS: UpcomingEntry[] = [
   {
-    name: 'Hoppy Pilsner',
-    style: 'Double Dry Hopped Pilsner',
+    name: 'Hoppy Lager',
+    style: 'Whirlpooled and Dry Hopped Lager',
     srm: 5.2,
     notes: 'Planned upcoming brew',
   },
