@@ -1,4 +1,4 @@
-kiexport interface TaplistItem {
+export interface TaplistItem {
   /** Beer or cider name */
   name: string;
   /** Short description shown under the name */
