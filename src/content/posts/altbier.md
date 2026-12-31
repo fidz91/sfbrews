@@ -107,8 +107,6 @@ I was wanting to brew something more malt forward and having a passion for all t
 - **Brew Date**: 2026-02-08
 - **Packaged / Kegged**: 2026-02-19
 
-Add your grain-to-glass brewday observations, mash/lauter notes, fermentation progress, and conditioning details.
-
 Well, having to step away for a few minutes to put a child back to sleep meant I missed the kettle temperature running away during the mash. On my return it was sitting at 74°C as there was no circulation in my old Klarstein kettle. I added a couple of litres of cold water from the tap to drop the temperature back down but the damage was done and I'd extracted to many unfermentable dextrins. 
 
 I pushed on through with the rest of brew to see how it would turn out. I expected a slight drop in efficiency, so I'm not sure how Brewfather has calculated the increase?!
