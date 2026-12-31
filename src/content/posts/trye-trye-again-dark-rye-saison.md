@@ -1,13 +1,13 @@
 ---
 title: "Trye, Trye Again - Dark Rye Saison"
 subtitle: "Recipe & Brewday"
-description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Trye, Trye Again - Dark Rye Saison (Saison — BJCP 25B)."
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Trye, Trye Again - Dark Rye Saison (Saison)."
 pubDate: 2026-10-13
 category: "recipe"
 featured: false
 hidden: true
 batchNumber: "Batch #6"
-beerStyle: "Saison — BJCP 25B"
+beerStyle: "Saison"
 readingTime: "5 min read"
 # heroImage: "trye-trye-again-dark-rye-saison.jpg"   # Drop _images/trye-trye-again-dark-rye-saison.jpg to auto-set, or specify a filename/URL here
 tags: ["recipe", "brewday", "saison", "trye-trye-again-dark-rye-saison"]

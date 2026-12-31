@@ -3,7 +3,7 @@ interface CompetitionData {
   eventName: string;
   date: string;
   location?: string;
-  bjcpCategory: string;
+  bjcpCategory?: string;
   entryBeer: string;
   batchNumber?: string;
   score?: number;
@@ -45,7 +45,8 @@ const breakdownItems = competition.scoresBreakdown
       </span>
       <h3 class="comp-title">
         {competition.entryBeer}
-        {competition.batchNumber ? ` (${competition.batchNumber})` : ''} &middot; BJCP {competition.bjcpCategory}
+        {competition.batchNumber ? ` (${competition.batchNumber})` : ''}
+        {competition.bjcpCategory ? ` · BJCP ${competition.bjcpCategory}` : ''}
       </h3>
     </div>
 

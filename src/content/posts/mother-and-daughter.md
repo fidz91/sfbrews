@@ -1,13 +1,13 @@
 ---
 title: "Mother and Daughter"
 subtitle: "Recipe & Brewday"
-description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Mother and Daughter (British Golden Ale — BJCP 12A)."
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Mother and Daughter (British Golden Ale)."
 pubDate: 2026-04-06
 category: "recipe"
 featured: false
 hidden: true
 batchNumber: "Batch #2"
-beerStyle: "British Golden Ale — BJCP 12A"
+beerStyle: "British Golden Ale"
 readingTime: "5 min read"
 # heroImage: "mother-and-daughter.jpg"   # Drop _images/mother-and-daughter.jpg to auto-set, or specify a filename/URL here
 tags: ["recipe", "brewday", "british-golden-ale", "mother-and-daughter"]

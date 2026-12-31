@@ -13,7 +13,7 @@ pubDate: 2026-10-27
 category: "recipe"               # Keeps this in the Recipes index and Brew Journal
 featured: true                   # Set true to feature on the homepage
 batchNumber: "Batch #050"
-beerStyle: "Style Name — BJCP 00A"
+beerStyle: "Style Name"
 readingTime: "5 min read"
 # heroImage accepts EITHER a filename uploaded to `_images/` (e.g. "my-beer.jpg") OR a full URL ("https://...")
 heroImage: "https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=1200&q=80"

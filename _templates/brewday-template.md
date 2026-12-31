@@ -11,7 +11,7 @@ pubDate: 2026-10-27
 category: "brewday"
 featured: false
 batchNumber: "Batch #050"
-beerStyle: "Style Name — BJCP 00A"
+beerStyle: "Style Name"
 readingTime: "5 min read"
 heroImage: "https://images.unsplash.com/photo-1608270196042-286b68a42171?auto=format&fit=crop&w=1200&q=80"
 tags: ["brewday", "style-tag", "batch-050"]

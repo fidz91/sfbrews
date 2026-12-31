@@ -1,98 +1,107 @@
 ---
 import { getCollection } from 'astro:content';
-import { ACTIVE_TAPS, ACTIVE_FERMENTERS, UPCOMING_BREWS } from '../data/taplist';
-import { isPostVisible, withBase } from '../utils/srm';
+import {
+  ACTIVE_TAPS,
+  ACTIVE_FERMENTERS,
+  UPCOMING_BREWS,
+  type TaplistItem,
+} from '../data/taplist';
+import { isPostVisible, srmToHex, withBase } from '../utils/srm';
 
 const visiblePostSlugs = new Set(
   (await getCollection('posts')).filter(isPostVisible).map((p) => p.slug)
 );
 const canLink = (slug?: string) => Boolean(slug && visiblePostSlugs.has(slug));
+
+const NAMED_COLOURS: Record<string, string> = {
+  pale: '#FFE699',
+  straw: '#FFD878',
+  blonde: '#FFD878',
+  yellow: '#FFCA5A',
+  gold: '#FBB123',
+  golden: '#FBB123',
+  cider: '#FBB123',
+  amber: '#DE7C00',
+  copper: '#C35900',
+  red: '#A63E00',
+  ruby: '#8E2900',
+  brown: '#6B1400',
+  mahogany: '#6B1400',
+  dark: '#36080A',
+  porter: '#36080A',
+  stout: '#1F0506',
+  black: '#1F0506',
+};
+
+function resolveTapColour(colour?: string | number): string | undefined {
+  if (colour === undefined || colour === null) return undefined;
+  if (typeof colour === 'number' && Number.isFinite(colour)) {
+    return srmToHex(colour);
+  }
+  const str = String(colour).trim();
+  if (!str) return undefined;
+  const asNum = Number(str);
+  if (!Number.isNaN(asNum)) {
+    return srmToHex(asNum);
+  }
+  if (/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(str)) {
+    return str;
+  }
+  return NAMED_COLOURS[str.toLowerCase()] || str;
+}
+
+const sections: { label: string; items: TaplistItem[]; emptyText: string; live?: boolean }[] = [
+  { label: 'ON TAP', items: ACTIVE_TAPS, emptyText: 'None', live: true },
+  { label: 'FERMENTING', items: ACTIVE_FERMENTERS, emptyText: 'Empty' },
+  { label: 'COMING UP', items: UPCOMING_BREWS, emptyText: 'TBD' },
+];
 ---
 
-<section class="status-strip" id="taplist" aria-label="Currently On Tap, Fermenting, and Upcoming">
-  <div class="status-cell">
-    <span class="status-key">
-      <span class="tap-dot" aria-hidden="true"></span>
-      ON TAP
-    </span>
-    <span class="status-val">
-      {
-        ACTIVE_TAPS.length > 0 ? (
-          ACTIVE_TAPS.map((tap, idx) => (
-            <>
-              {idx > 0 && <span class="sep">, </span>}
-              {canLink(tap.postSlug) ? (
-                <a href={withBase(`/posts/${tap.postSlug}`)} class="status-link">
-                  {tap.name}
-                </a>
-              ) : (
-                <span>{tap.name}</span>
-              )}
-              {(tap.bjcpCode || tap.abv !== undefined) && (
-                <span class="status-meta">
-                  {' '}
-                  ({[tap.bjcpCode, tap.abv !== undefined ? `${tap.abv.toFixed(1)}%` : null]
-                    .filter(Boolean)
-                    .join(' · ')})
-                </span>
-              )}
-            </>
-          ))
-        ) : (
-          <span class="status-muted">None</span>
-        )
-      }
-    </span>
-  </div>
+<section class="status-strip" id="taplist" aria-label="Currently On Tap, Fermenting, and Coming Up">
+  {
+    sections.map((section) => (
+      <div class="status-cell">
+        <span class="status-key">
+          {section.live && <span class="tap-dot" aria-hidden="true" />}
+          {section.label}
+        </span>
 
-  <div class="status-cell">
-    <span class="status-key">FERMENTING</span>
-    <span class="status-val">
-      {
-        ACTIVE_FERMENTERS.length > 0 ? (
-          ACTIVE_FERMENTERS.map((fv, idx) => (
-            <>
-              {idx > 0 && <span class="sep">, </span>}
-              {canLink(fv.postSlug) ? (
-                <a href={withBase(`/posts/${fv.postSlug}`)} class="status-link">
-                  {fv.name}
-                </a>
-              ) : (
-                <span>{fv.name}</span>
-              )}
-              <span class="status-meta"> ({fv.stage})</span>
-            </>
-          ))
+        {section.items.length > 0 ? (
+          <ul class="tap-items">
+            {section.items.map((item) => {
+              const swatch = resolveTapColour(item.colour);
+              return (
+                <li class="tap-item">
+                  <div class="tap-row-head">
+                    {swatch && (
+                      <span
+                        class="tap-swatch"
+                        style={`background-color: ${swatch};`}
+                        aria-hidden="true"
+                      />
+                    )}
+                    {canLink(item.postSlug) ? (
+                      <a href={withBase(`/posts/${item.postSlug}`)} class="status-link">
+                        {item.name}
+                      </a>
+                    ) : (
+                      <span class="tap-name">{item.name}</span>
+                    )}
+                    {item.percent !== undefined && (
+                      <span class="status-meta">{item.percent.toFixed(1)}%</span>
+                    )}
+                  </div>
+                  {item.description && <p class="tap-desc">{item.description}</p>}
+                </li>
+              );
+            })}
+          </ul>
         ) : (
-          <span class="status-muted">Empty</span>
-        )
-      }
-    </span>
-  </div>
-
-  <div class="status-cell">
-    <span class="status-key">NEXT UP</span>
-    <span class="status-val">
-      {
-        UPCOMING_BREWS.length > 0 ? (
-          UPCOMING_BREWS.map((up, idx) => (
-            <>
-              {idx > 0 && <span class="sep">, </span>}
-              {canLink(up.postSlug) ? (
-                <a href={withBase(`/posts/${up.postSlug}`)} class="status-link">
-                  {up.name}
-                </a>
-              ) : (
-                <span>{up.name}</span>
-              )}
-            </>
-          ))
-        ) : (
-          <span class="status-muted">TBD</span>
-        )
-      }
-    </span>
-  </div>
+          <span class="status-muted">{section.emptyText}</span>
+        )}
+      </div>
+    ))
+  }
 </section>
 
 <style>
@@ -106,10 +115,9 @@ const canLink = (slug?: string) => Boolean(slug && visiblePostSlugs.has(slug));
   }
 
   .status-cell {
-    padding: 0.72rem 1rem;
+    padding: 0.8rem 1rem;
     display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
+    flex-direction: column;
     gap: 0.45rem;
     font-size: 0.84rem;
     line-height: 1.4;
@@ -139,9 +147,40 @@ const canLink = (slug?: string) => Boolean(slug && visiblePostSlugs.has(slug));
     display: inline-block;
   }
 
-  .status-val {
+  .tap-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .tap-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .tap-row-head {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.42rem;
+  }
+
+  .tap-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    flex-shrink: 0;
+    display: inline-block;
+  }
+
+  .tap-name {
+    font-weight: 600;
     color: var(--ink);
-    font-weight: 500;
   }
 
   .status-link {
@@ -160,6 +199,13 @@ const canLink = (slug?: string) => Boolean(slug && visiblePostSlugs.has(slug));
   .status-meta {
     font-family: var(--font-mono);
     font-size: 0.75rem;
+    color: var(--ink-secondary);
+  }
+
+  .tap-desc {
+    margin: 0;
+    font-size: 0.78rem;
+    line-height: 1.45;
     color: var(--ink-secondary);
   }
 

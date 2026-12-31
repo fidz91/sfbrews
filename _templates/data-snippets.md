@@ -4,58 +4,25 @@ Use these snippets when updating the live **Taplist / Fermenters / Upcoming Brew
 
 ---
 
-## 1. New Tap Entry (`src/data/taplist.ts` -> `ACTIVE_TAPS`)
+## 1. Taplist / Fermenting / Coming Up Entry (`src/data/taplist.ts`)
 
-```ts
-  {
-    tapNumber: 1,
-    tapLabel: 'ON TAP',
-    name: 'Beer Name',
-    style: 'Beer Style Name',
-    bjcpCode: '25B',
-    abv: 5.5,
-    srm: 12.0,                   // Controls the beer color swatch (2 = straw, 15 = amber, 35 = stout)
-    tastingNotes: 'Short tasting notes shown on the taplist board.',
-    postSlug: 'your-recipe-filename-without-md', // Optional: links to /posts/your-recipe-filename-without-md
-  },
-```
-
----
-
-## 2. New Fermenter Entry (`src/data/taplist.ts` -> `ACTIVE_FERMENTERS`)
-
-*(Leave `ACTIVE_FERMENTERS = []` when fermenters are empty.)*
+All three sections (`ACTIVE_TAPS`, `ACTIVE_FERMENTERS`, and `UPCOMING_BREWS`) use the exact same simple format—so you can move an item straight from Coming Up → Fermenting → On Tap:
 
 ```ts
   {
     name: 'Beer Name',
-    style: 'Beer Style Name',
-    stage: 'Primary Fermentation',
-    currentGravity: 1.020,
-    targetFg: 1.010,
-    srm: 8.5,
-    statusNote: 'Fermentation notes.',
-    postSlug: 'your-post-filename-without-md', // Optional
+    description: 'Short one-line description.',
+    colour: 'Gold',                // SRM number (e.g. 5.2, 43.5), colour word ('Straw', 'Gold', 'Amber', 'Copper', 'Red', 'Brown', 'Dark', 'Black'), or hex
+    percent: 5.2,                  // Optional ABV % (omit while fermenting or upcoming)
+    postSlug: 'your-post-slug',    // Optional: links to /posts/your-post-slug once published
   },
 ```
 
----
-
-## 3. New Upcoming Brew Entry (`src/data/taplist.ts` -> `UPCOMING_BREWS`)
-
-```ts
-  {
-    name: 'Beer Name',
-    style: 'Beer Style Name',
-    srm: 10.0,
-    notes: 'Planned upcoming brew',
-    postSlug: 'your-post-filename-without-md', // Optional
-  },
-```
+*(Leave any array empty like `ACTIVE_FERMENTERS = []` when nothing is in that stage.)*
 
 ---
 
-## 4. New Competition Entry (`src/data/competitions.ts` -> `COMPETITION_RECORDS`)
+## 2. New Competition Entry (`src/data/competitions.ts` -> `COMPETITION_RECORDS`)
 
 ```ts
   {

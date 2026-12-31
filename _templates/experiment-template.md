@@ -11,7 +11,7 @@ pubDate: 2026-10-27
 category: "experiment"           # Automatically displays on the Experiments page
 featured: true
 batchNumber: "Batch #050A / #050B"
-beerStyle: "Style Name — BJCP 00A"
+beerStyle: "Style Name"
 readingTime: "7 min read"
 heroImage: "https://images.unsplash.com/photo-1518176258769-f227c798150e?auto=format&fit=crop&w=1200&q=80"
 tags: ["experiment", "split-batch", "triangle-test", "style-tag"]

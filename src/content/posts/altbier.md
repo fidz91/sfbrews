@@ -1,13 +1,13 @@
 ---
 title: "Altbier-turned-Dark Mild"
 subtitle: "Recipe & Brewday"
-description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Hannah's Altbier (Altbier — BJCP 7B)."
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Hannah's Altbier (Altbier)."
 pubDate: 2026-02-08
 category: "recipe"
 featured: false
 hidden: false
 batchNumber: "Batch 2026-1"
-beerStyle: "Altbier — BJCP 7B"
+beerStyle: "Altbier"
 readingTime: "5 min read"
 # heroImage: "altbier.jpg"   # Drop _images/hannahs-altbier.jpg to auto-set, or specify a filename/URL here
 tags: ["recipe", "brewday", "altbier"]

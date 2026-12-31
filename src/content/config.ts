@@ -84,7 +84,7 @@ const competitionSchema = z.object({
   eventName: z.string(),
   date: z.string(),
   location: z.string().optional(),
-  bjcpCategory: z.string(),
+  bjcpCategory: z.string().optional(),
   entryBeer: z.string(),
   batchNumber: z.string().optional(),
   score: z.number().optional(),

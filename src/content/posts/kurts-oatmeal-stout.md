@@ -1,13 +1,13 @@
 ---
 title: "Kurt's Oatmeal Stout"
 subtitle: "Recipe & Brewday"
-description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Kurt's Oatmeal Stout (Oatmeal Stout — BJCP 16B)."
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Kurt's Oatmeal Stout (Oatmeal Stout)."
 pubDate: 2026-08-25
 category: "recipe"
 featured: false
 hidden: true
 batchNumber: "Batch #5"
-beerStyle: "Oatmeal Stout — BJCP 16B"
+beerStyle: "Oatmeal Stout"
 readingTime: "5 min read"
 # heroImage: "kurts-oatmeal-stout.jpg"   # Drop _images/kurts-oatmeal-stout.jpg to auto-set, or specify a filename/URL here
 tags: ["recipe", "brewday", "oatmeal-stout", "kurts-oatmeal-stout"]

@@ -1,13 +1,13 @@
 ---
 title: "Christmas Black Forest Stout"
 subtitle: "Recipe & Brewday"
-description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Christmas Black Forest Stout (Irish Extra Stout — BJCP 15C)."
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Christmas Black Forest Stout (Irish Extra Stout)."
 pubDate: 2026-11-15
 category: "recipe"
 featured: false
 hidden: true
 batchNumber: "Batch #7"
-beerStyle: "Irish Extra Stout — BJCP 15C"
+beerStyle: "Irish Extra Stout"
 readingTime: "5 min read"
 # heroImage: "christmas-black-forest-stout.jpg"   # Drop _images/christmas-black-forest-stout.jpg to auto-set, or specify a filename/URL here
 tags: ["recipe", "brewday", "irish-extra-stout", "christmas-black-forest-stout"]

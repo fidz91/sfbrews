@@ -154,14 +154,7 @@ function formatHopTiming(hop, mappedUse) {
 
 function formatStyle(style) {
   if (!style || !style.name) return undefined;
-  const name = style.name.trim();
-  const catNum = style.categoryNumber ? String(style.categoryNumber).replace(/^0+/, '') : '';
-  const letter = style.styleLetter ? String(style.styleLetter).trim() : '';
-  const code = `${catNum}${letter}`;
-  if (code) {
-    return `${name} — BJCP ${code}`;
-  }
-  return name;
+  return style.name.trim();
 }
 
 function formatMiscAmount(misc) {

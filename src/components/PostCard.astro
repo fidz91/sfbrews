@@ -98,8 +98,9 @@ const formattedDate = pubDate.toLocaleDateString('en-US', {
 
   .post-card-media {
     display: block;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 1 / 1;
     width: 100%;
+    overflow: hidden;
     border-bottom: 1px solid var(--border);
   }
 
@@ -107,6 +108,8 @@ const formattedDate = pubDate.toLocaleDateString('en-US', {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
   }
 
   .post-card:hover .post-card-img {

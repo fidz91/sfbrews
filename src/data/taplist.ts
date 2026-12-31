@@ -1,79 +1,39 @@
-export interface TapEntry {
-  tapNumber?: number;
-  tapLabel?: string;
+export interface TaplistItem {
+  /** Beer or cider name */
   name: string;
-  batchNumber?: string;
-  style: string;
-  bjcpCode?: string;
-  abv?: number;
-  ibu?: number;
-  og?: number;
-  fg?: number;
-  srm: number;
-  kegRemainingPercent?: number;
-  servingTemp?: string;
-  glassware?: string;
-  tastingNotes?: string;
+  /** Short description shown under the name */
+  description?: string;
+  /** Colour swatch: SRM number (e.g. 5.2, 43.5), word ('Straw', 'Gold', 'Amber', 'Copper', 'Red', 'Brown', 'Dark', 'Black'), or hex ('#FBB123') */
+  colour?: string | number;
+  /** ABV percentage (e.g. 5.5 for 5.5%) — optional */
+  percent?: number;
+  /** Optional post filename in `src/content/posts/` (without `.md`) */
   postSlug?: string;
 }
 
-export interface FermenterEntry {
-  vessel?: string;
-  name: string;
-  batchNumber?: string;
-  style: string;
-  stage: string;
-  dayInFermenter?: number;
-  plannedTotalDays?: number;
-  currentGravity?: number;
-  targetFg?: number;
-  currentTemp?: string;
-  yeastStrain?: string;
-  srm: number;
-  statusNote?: string;
-  postSlug?: string;
-}
-
-export interface UpcomingEntry {
-  name: string;
-  style: string;
-  srm: number;
-  notes?: string;
-  postSlug?: string;
-}
-
-export const ACTIVE_TAPS: TapEntry[] = [
+export const ACTIVE_TAPS: TaplistItem[] = [
   {
-    tapNumber: 1,
-    tapLabel: 'ON TAP',
     name: 'Cherry Stout',
-    style: 'Fruit Stout',
-    bjcpCode: '',
-    srm: 43.5,
-    tastingNotes: 'A roasty stout with the tang of cherries at the back. Easy drinking',
-    postSlug: 'cherry-stout',
+    description: 'A roasty stout with the tang of cherries at the back. Easy drinking.',
+    colour: 43.5,
+    percent: 5.5,
+    postSlug: 'christmas-black-forest-stout',
   },
 ];
 
-export const ACTIVE_FERMENTERS: FermenterEntry[] = [
-  // Currently empty — add an entry here when a batch is in the fermenter
+export const ACTIVE_FERMENTERS: TaplistItem[] = [
   {
-    tapNumber: 2,
-    tapLabel: 'FERMENTING',
     name: 'Cider',
-    style: 'Ross on Wye OneJuice',
-    bjcpCode: '',
-    srm: ,
-    tastingNotes: 'Split batch, some wild, some with CML Cider yeast',
+    description: 'Ross on Wye OneJuice — split batch, some wild, some with CML Cider yeast.',
+    colour: 'Gold',
     postSlug: 'cider-onejuice',
   },
 ];
 
-export const UPCOMING_BREWS: UpcomingEntry[] = [
+export const UPCOMING_BREWS: TaplistItem[] = [
   {
     name: 'Hoppy Lager',
-    style: 'Whirlpooled and Dry Hopped Lager',
-    srm: 5.2,
-    notes: 'Planned upcoming brew',
+    description: 'Whirlpooled and dry hopped lager.',
+    colour: 5.2,
   },
 ];

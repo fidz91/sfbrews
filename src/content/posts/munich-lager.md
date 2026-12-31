@@ -1,13 +1,13 @@
 ---
 title: "Munich Lager — If you're going to do wrong, do wrong right"
 subtitle: "Recipe & Brewday"
-description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Munich Lager (International Amber Lager — BJCP 2B)."
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Munich Lager (International Amber Lager)."
 pubDate: 2026-05-26
 category: "recipe"
 featured: false
 hidden: true
 batchNumber: "Batch #3"
-beerStyle: "International Amber Lager — BJCP 2B"
+beerStyle: "International Amber Lager"
 readingTime: "5 min read"
 # heroImage: "munich-lager.jpg"   # Drop _images/munich-lager.jpg to auto-set, or specify a filename/URL here
 tags: ["recipe", "brewday", "international-amber-lager", "munich-lager"]

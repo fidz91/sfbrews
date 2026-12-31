@@ -1,13 +1,13 @@
 ---
 title: "Summer Rye Saison"
 subtitle: "Recipe & Brewday"
-description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Summer Rye Saison (Saison — BJCP 25B)."
+description: "Recipe specifications, grist bill, hop schedule, and brewday notes for Summer Rye Saison (Saison)."
 pubDate: 2026-06-13
 category: "recipe"
 featured: false
 hidden: true
 batchNumber: "Batch #4"
-beerStyle: "Saison — BJCP 25B"
+beerStyle: "Saison"
 readingTime: "5 min read"
 # heroImage: "summer-rye-saison.jpg"   # Drop _images/summer-rye-saison.jpg to auto-set, or specify a filename/URL here
 tags: ["recipe", "brewday", "saison", "summer-rye-saison"]
