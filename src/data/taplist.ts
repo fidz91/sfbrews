@@ -24,7 +24,7 @@ export const ACTIVE_TAPS: TaplistItem[] = [
 export const ACTIVE_FERMENTERS: TaplistItem[] = [
   {
     name: 'Cider',
-    description: 'Ross on Wye OneJuice — split batch, some wild, some with CML Cider yeast.',
+    description: 'Ross on Wye OneJuice - split batch: some wild, some with CML Cider yeast.',
     colour: 'Gold',
     postSlug: 'cider-onejuice',
   },
