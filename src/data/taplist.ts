@@ -1,4 +1,4 @@
-export interface TaplistItem {
+kiexport interface TaplistItem {
   /** Beer or cider name */
   name: string;
   /** Short description shown under the name */
@@ -25,7 +25,7 @@ export const ACTIVE_FERMENTERS: TaplistItem[] = [
   {
     name: 'Cider',
     description: 'Ross on Wye OneJuice — split batch, some wild, some with CML Cider yeast.',
-    colour: 'Gold',
+    colour: 'SandyBrown',
     postSlug: 'cider-onejuice',
   },
 ];
